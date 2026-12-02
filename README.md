@@ -22,6 +22,7 @@
 │       ├── explain-code/
 │       ├── fitness-diet-planner-free/
 │       ├── frontend-design/
+│       ├── i-have-adhd/
 │       ├── perf-prof/
 │       ├── skill-creator/
 │       ├── teach/
@@ -42,7 +43,7 @@
 
 ### Skills
 
-当前共 20 个独立 skill：自建 3 个，外部 17 个（含 AlphaEar 的 9 个）。目录名与 skill 名称可能不同，例如 `fitness-diet-planner-free/` 中定义的名称为 `fitness-diet-planner`。
+当前共 21 个独立 skill：自建 3 个，外部 18 个（含 AlphaEar 的 9 个）。目录名与 skill 名称可能不同，例如 `fitness-diet-planner-free/` 中定义的名称为 `fitness-diet-planner`。
 
 | Skill | 分类 | 作用 | 触发方式 |
 | --- | --- | --- | --- |
@@ -55,6 +56,7 @@
 | [draw-io](#draw-io--drawio-图表) | 外部 | 创建、编辑和审查 draw.io 图表：`.drawio` XML 编辑、PNG 转换、布局调整、AWS 图标 | 描述需求自动触发 |
 | [explain-code](#explain-code--代码讲解) | 外部 | 用类比、ASCII 示意图、执行步骤和常见误区，清晰解释代码与代码库 | 询问代码如何工作、教学或理解代码库时自动触发 |
 | [fitness-diet-planner](#fitness-diet-planner--训练与饮食计划) | 外部 | 生成训练与饮食计划，计算热量和宏量营养素，并通过照片或文字记餐 | 制定或调整训练饮食计划、拍照记餐时触发 |
+| [i-have-adhd](#i-have-adhd--行动优先的回复) | 外部 | 把可执行的动作放在开头，用编号呈现步骤，并突出当前进度 | 在 Codex 中输入 `$i-have-adhd` 显式启用 |
 | [perf-prof](#perf-prof--linux-系统性能分析) | 外部 | 使用 perf-prof 分析 CPU、调度、内存、IO、虚拟化和系统调用性能 | 排查 Linux 性能问题或学习相关内核机制时触发 |
 | [alphaear-stock](#alphaear-stock--股票代码与行情) | 外部 / AlphaEar | 搜索 A 股、港股、美股代码，获取历史行情和基础面信息 | 询问股票代码、近期价格变化或公司股票信息时自动触发 |
 | [alphaear-news](#alphaear-news--财经新闻与预测市场) | 外部 / AlphaEar | 拉取实时财经热点、聚合多源趋势，并获取 Polymarket 预测市场数据 | 需要实时财经新闻、热点趋势或预测市场摘要时自动触发 |
@@ -231,6 +233,12 @@ skill 会区分全局参数和子命令参数，检查 Bucket、Region、本地�
 ```text
 根据我的身体数据和器械条件，制定一周减脂训练与饮食计划，并帮我记录每天的餐食
 ```
+
+### i-have-adhd — 行动优先的回复
+
+面向需要更易扫读的回复的读者。把可执行的动作放在开头，用编号列出步骤，说明当前进度，并减少题外内容。Codex 中显式输入 `$i-have-adhd` 启用，输入 `stop adhd mode` 或 `normal mode` 关闭。
+
+本仓库保留了上游 skill 文件、宿主配置和 MIT 许可证。收录版本见 [本地 README](./skills/external/i-have-adhd/README.md)，原始来源为 [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)。
 
 ### perf-prof — Linux 系统性能分析
 
